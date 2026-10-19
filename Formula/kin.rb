@@ -8,28 +8,28 @@
 class Kin < Formula
   desc "Graph-native code repository for AI agents and the people who build with them"
   homepage "https://github.com/kinlab-ai/kin"
-  version "0.8.6"
+  version "0.8.7"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/kinlab-ai/kin/releases/download/v#{version}/kin-macos-aarch64.tar.gz"
-      sha256 "f960f6218992ba28e10b099102edf5b156f0f2a0f30f6bd351cc00c07aa9ce62"
+      sha256 "9518b50c0c44adbe857b9b90a20147cae9c28708d5435f0053e78051e5ebf617"
     end
     on_intel do
       url "https://github.com/kinlab-ai/kin/releases/download/v#{version}/kin-macos-x86_64.tar.gz"
-      sha256 "962766a894611140eea78726af2680cc146506af38aa7b6a28cddcffb724d122"
+      sha256 "51f8089e1fcdb04aac9270ffe74405b1db3fbcfbee01458d73eecea789aee4d8"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/kinlab-ai/kin/releases/download/v#{version}/kin-linux-x86_64.tar.gz"
-      sha256 "1103393fba976f2649f2f519c638865fc9ad83cd90eae768b1625689cb0ba9b5"
+      sha256 "76ed29c90c8ff162cdbbe19355b39f8851d6d6b4a2bbed72cd9dd796438af191"
     end
     on_arm do
       url "https://github.com/kinlab-ai/kin/releases/download/v#{version}/kin-linux-aarch64.tar.gz"
-      sha256 "40964050ae4e6edd46e741ec4dc0065bfe4859eca81b207b3faddf667a4769de"
+      sha256 "bebe3ab504f1eb7305d81d98c13bb0a062fa9cd7042d5dcc75bcccdd0d6336d5"
     end
   end
 
