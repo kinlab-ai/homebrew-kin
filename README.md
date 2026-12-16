@@ -1,6 +1,6 @@
 # Homebrew Kin
 
-Homebrew tap for [Kin](https://github.com/kinlab-ai/kin), a graph-native code repository for AI agents and the people who build with them.
+Homebrew tap for Kin's old code graph CLI. It is no longer maintained. Kin today is at [kinlab.ai](https://kinlab.ai).
 
 ## Install
 
